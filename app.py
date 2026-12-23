@@ -8,21 +8,16 @@ st.set_page_config(
 )
 
 st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
-
 # Tạo dữ liệu
 data = {
-    "Ho_ten": ["An", "Bình", "Chi", "Dũng", "Hà",
-               "Lan", "Minh", "Nam", "Phúc", "Trang"],
-
-    "Chuyen_can": [8, 8.5, 6, 9, 7.5, 6.5, 8.5, 7, 7.5, 9.5],
-
-    "Giua_ky": [7.5, 8, 6.5, 9.5, 7, 6, 9, 7.5, 8, 9],
-
-    "Cuoi_ky": [8, 8.5, 6, 9, 7.5, 6.5, 8.5, 7, 7.5, 9.5]
-}
-
-df = pd.DataFrame(data)
-
+    "Ho_ten": ["Vy", "Ngọc", "Nhi", "Yến", "Phát",
+               "Hiền", "Trí", "Thiên", "Thư", "Trúc"],
+    "Chuyen_can" : [8, 9, 8.5, 8, 6, 7.5, 7, 6.5, 9.5, 8],
+    "Giua_ky" : [9.5, 8, 9, 7.5, 6, 7, 6.5, 9, 8.5, 7],
+    "Cuoi_ky" : [9, 8.5, 7.5, 8, 7, 8, 6, 6.5, 9.5, 9],
+    "Tong_ket" : [8.95, 8.45, 8.15, 7.85, 6.5, 7.6, 6.35, 7.25, 9.2, 8.2]
+    }
+df = pd.DataFrame(du_lieu)
 # Tính điểm tổng kết
 df["Tong_ket"] = (
     0.2 * df["Chuyen_can"]
@@ -111,6 +106,6 @@ st.pyplot(fig)
 st.markdown("---")
 
 st.caption(
-    "Người thực hiện: Võ Nguyễn Tường Vy"
+    "Võ Nguyễn Tường Vy"
     " | MSSV: 082308013986"
 )
