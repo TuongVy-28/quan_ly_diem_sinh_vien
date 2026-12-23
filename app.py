@@ -17,7 +17,7 @@ data = {
     "Cuoi_ky" : [9, 8.5, 7.5, 8, 7, 8, 6, 6.5, 9.5, 9],
     "Tong_ket" : [8.95, 8.45, 8.15, 7.85, 6.5, 7.6, 6.35, 7.25, 9.2, 8.2]
     }
-df = pd.DataFrame(du_lieu)
+df = pd.DataFrame(data)
 # Tính điểm tổng kết
 df["Tong_ket"] = (
     0.2 * df["Chuyen_can"]
